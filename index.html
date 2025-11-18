@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Bot</title>
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!--font end-->
+    <!--font awsome icone-->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+    <!--css link-->
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+
+    <div class="main">
+        <!--page logo-->
+        <div class="logo">
+            <div class="container">
+                <p>Movie<span>Bot.</span></p>
+            </div>
+        </div>
+        <!--logo eng-->
+        <!--search container-->
+        <div class="search-container">
+            <div class="search-elemets">
+                <h3>Search Movie:</h3>
+                <input type="text" class="search" placeholder="Search Movie Here..." id="search-box" onkeyup="findMovies()" onclick = "findMovies()"/> 
+
+                <div class="search-list" id="search-list">
+                    <!--list-->
+                    <!-- <div class="list-items">
+                        <div class="item-thumnail">
+                            <img src="./img/$_57.jpeg" alt="">
+                        </div>
+                        <div class="items-info">
+                            <h3>Avengers end game vol.1</h3>
+                            <p>2017</p>
+                        </div>
+                    </div> -->
+                </div>
+                
+            </div>
+        </div>
+    
+    <!--search content end-->
+
+    <!--movie info container-->
+
+        <div class="container">
+            <div class="result-container">
+                <div class="resuld-grid" id="resuld-grid">
+                    <!-- <div class="movie-poster">
+                        <img src="./img/$_57.jpeg" alt="">
+                    </div>
+                    <div class="movie-info">
+                        <h3 class="movie-title">Avengers end game vol.1</h3>
+                        <ul class="movie-misc-info">
+                            <li class="year">Year: 2019</li>
+                            <li class="rated">Rated: PG-13</li>
+                            <li class="release">Release: 05 Dec 2019</li>
+                            
+                        </ul>
+                        <p class="genre"><b>Genre:</b> Action, Adventure, Comedy</p>
+                        <p class="writer"><b>Writer:</b> James Gunn, Don Abnett, Andy Lanning</p>
+                        <p class="actors"><b>Actors:</b> Chris, Pratt, Zoe Soldana, Dave Bautista</p>
+                        <p class="plot"><b>Plot:</b> Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut reiciendis quo sunt velit
+                        magnam dolores qui maxime autem pariatur numquam fugit eum deleniti illo vitae blanditiis incidunt, ipsum dolorem a?</p>
+                        <p class="language"><b>Language:</b> English</p>
+                        <p class="awards"><b><i class="fas fa-award"></i></b>Nominated for 1 Oscar</p>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--js link here-->
+    <script src="./api.js"></script>
+</body>
+</html>
